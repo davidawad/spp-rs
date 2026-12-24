@@ -1,5 +1,11 @@
 # spp-rs
 
+Read Southwest Power Pool prices, load and generation mix from Rust with no account.
+
+![Day-ahead hub prices from an invented file](docs/showcase/showcase.png)
+
+*Real output on invented sample data; more in [docs/showcase.md](docs/showcase.md).*
+
 Async Rust client for [SPP](https://www.spp.org) (Southwest Power Pool) public market data. It reads
 the anonymous file browser on `portal.spp.org` (the successor of `marketplace.spp.org`): LMPs by
 settlement location, hubs, load, generation mix and the dashboard chart feeds. Typed responses,
@@ -137,6 +143,10 @@ cargo test -- --ignored --nocapture # live checks against the portal
 
 GPL-3.0-or-later; see [LICENSE](LICENSE).
 Not affiliated with SPP; check SPP's terms of use (the portal's acceptable-use policy) for the data you republish.
+
+## Related crates
+
+No crate on crates.io covers SPP. Checked on crates.io 2026-12-24.
 
 ## Terms
 

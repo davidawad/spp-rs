@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="727" height="372" font-family="Menlo, Monaco, Courier New, monospace" font-size="18">
+<rect width="727" height="372" rx="12" fill="#1e2127"/>
+<circle cx="28" cy="26" r="7" fill="#ff5f56"/><circle cx="52" cy="26" r="7" fill="#ffbd2e"/><circle cx="76" cy="26" r="7" fill="#27c93f"/>
+<text x="28" y="66" fill="#7f848e" xml:space="preserve">$ cargo run -q --example showcase</text>
+<text x="28" y="92" fill="#d7dae0" xml:space="preserve">SPP day-ahead hub prices, $/MWh</text>
+<text x="28" y="118" fill="#d7dae0" xml:space="preserve">interval end      hub                 LMP congestion   losses</text>
+<text x="28" y="144" fill="#d7dae0" xml:space="preserve">2026-11-18 01:00  CRSP_HUB          17.43       0.00    -0.06</text>
+<text x="28" y="170" fill="#d7dae0" xml:space="preserve">2026-11-18 01:00  SPPNORTH_HUB      -6.40      -3.81     0.02</text>
+<text x="28" y="196" fill="#d7dae0" xml:space="preserve">2026-11-18 01:00  SPPSOUTH_HUB     -15.69     -19.00     0.13</text>
+<text x="28" y="222" fill="#d7dae0" xml:space="preserve">2026-11-18 02:00  CRSP_HUB          11.44       0.00    -0.02</text>
+<text x="28" y="248" fill="#d7dae0" xml:space="preserve">2026-11-18 02:00  SPPNORTH_HUB      -9.08      -4.36     0.02</text>
+<text x="28" y="274" fill="#d7dae0" xml:space="preserve">2026-11-18 02:00  SPPSOUTH_HUB     -20.86     -11.02     0.13</text>
+<text x="28" y="300" fill="#d7dae0" xml:space="preserve">2026-11-18 03:00  CRSP_HUB          18.04       0.00     0.06</text>
+<text x="28" y="326" fill="#d7dae0" xml:space="preserve">2026-11-18 03:00  SPPNORTH_HUB     -10.08      -6.26     0.01</text>
+<text x="28" y="352" fill="#d7dae0" xml:space="preserve">2026-11-18 03:00  SPPSOUTH_HUB     -12.10     -23.59     0.04</text>
+</svg>

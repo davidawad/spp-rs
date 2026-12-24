@@ -1,0 +1,11 @@
+SPP day-ahead hub prices, $/MWh
+interval end      hub                 LMP congestion   losses
+2026-11-18 01:00  CRSP_HUB          17.43       0.00    -0.06
+2026-11-18 01:00  SPPNORTH_HUB      -6.40      -3.81     0.02
+2026-11-18 01:00  SPPSOUTH_HUB     -15.69     -19.00     0.13
+2026-11-18 02:00  CRSP_HUB          11.44       0.00    -0.02
+2026-11-18 02:00  SPPNORTH_HUB      -9.08      -4.36     0.02
+2026-11-18 02:00  SPPSOUTH_HUB     -20.86     -11.02     0.13
+2026-11-18 03:00  CRSP_HUB          18.04       0.00     0.06
+2026-11-18 03:00  SPPNORTH_HUB     -10.08      -6.26     0.01
+2026-11-18 03:00  SPPSOUTH_HUB     -12.10     -23.59     0.04
